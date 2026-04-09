@@ -1,0 +1,147 @@
+:root {
+  --temple-blue: #0a1fa8 !important;
+  --temple-cyan: #59e1e6 !important;
+  --temple-yellow: #fff35a !important;
+  --temple-white: #ffffff !important;
+  --temple-bg: #f6f9ff !important;
+  --temple-soft: #dce7ff !important;
+  --toolbar-bgcolor: var(--temple-white) !important;
+  --toolbar-color: var(--temple-blue) !important;
+  --tab-selected-bgcolor: var(--temple-yellow) !important;
+  --tab-selected-textcolor: var(--temple-blue) !important;
+  --lwt-accent-color: var(--temple-bg) !important;
+  --toolbarbutton-border-radius: 0 !important;
+  --tab-border-radius: 0 !important;
+}
+
+:root,
+:root[tabsintitlebar],
+:root[inFullscreen="false"] {
+  --toolbar-bgcolor: var(--temple-white) !important;
+  --toolbarbutton-icon-fill: var(--temple-blue) !important;
+  --lwt-text-color: var(--temple-blue) !important;
+  --toolbar-field-color: var(--temple-blue) !important;
+  --toolbar-field-background-color: var(--temple-white) !important;
+}
+
+#main-window,
+#browser,
+#appcontent,
+#tabbrowser-tabbox,
+#tabbrowser-tabpanels {
+  background: var(--temple-bg) !important;
+}
+
+#navigator-toolbox {
+  background: var(--temple-white) !important;
+  color: var(--temple-blue) !important;
+  border-bottom: 2px solid var(--temple-blue) !important;
+  box-shadow: none !important;
+}
+
+#TabsToolbar,
+#titlebar,
+#PersonalToolbar {
+  background: var(--temple-bg) !important;
+  color: var(--temple-blue) !important;
+  box-shadow: none !important;
+}
+
+#nav-bar {
+  background: var(--temple-white) !important;
+  color: var(--temple-blue) !important;
+  border-top: 2px solid var(--temple-blue) !important;
+  border-bottom: 2px solid var(--temple-blue) !important;
+  box-shadow: none !important;
+}
+
+.titlebar-buttonbox-container,
+.titlebar-buttonbox,
+#back-button,
+#forward-button,
+#reload-button,
+#PanelUI-menu-button,
+#downloads-button,
+#unified-extensions-button,
+#fxa-toolbar-menu-button {
+  color: var(--temple-blue) !important;
+}
+
+.toolbarbutton-1,
+toolbarbutton {
+  border-radius: 0 !important;
+}
+
+.toolbarbutton-1:hover,
+toolbarbutton:hover {
+  background: #fffdf7 !important;
+}
+
+.tabbrowser-tab {
+  padding-inline: 2px !important;
+}
+
+.tabbrowser-tab .tab-background {
+  background: var(--temple-white) !important;
+  border: 2px solid var(--temple-blue) !important;
+  border-radius: 0 !important;
+  margin: 2px 2px 0 !important;
+  box-shadow: 2px 2px 0 var(--temple-soft) !important;
+}
+
+.tabbrowser-tab:hover .tab-background {
+  background: #fffdf7 !important;
+}
+
+.tabbrowser-tab[selected] .tab-background {
+  background: var(--temple-yellow) !important;
+  box-shadow: 2px 2px 0 #c05d00 !important;
+}
+
+.tabbrowser-tab[selected] .tab-label {
+  font-weight: 700 !important;
+}
+
+.tab-label,
+#urlbar-input,
+.urlbarView-row,
+.toolbarbutton-text {
+  color: var(--temple-blue) !important;
+}
+
+#urlbar-background,
+#searchbar,
+.findbar-textbox {
+  background: var(--temple-white) !important;
+  border: 2px solid var(--temple-blue) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+#urlbar[open] > #urlbar-background {
+  background: #fffdf7 !important;
+  border-color: var(--temple-yellow) !important;
+  box-shadow: none !important;
+}
+
+#urlbar-results,
+panelview,
+.panel-subview-body,
+menupopup {
+  background: #fffdf7 !important;
+  color: var(--temple-blue) !important;
+  border-color: var(--temple-blue) !important;
+}
+
+#sidebar-box,
+#sidebar-header,
+#browser,
+#tabbrowser-tabpanels {
+  background: var(--temple-bg) !important;
+  color: var(--temple-blue) !important;
+  border-color: var(--temple-blue) !important;
+}
+
+#PersonalToolbar {
+  border-top: 2px solid var(--temple-blue) !important;
+}

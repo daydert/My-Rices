@@ -1,0 +1,104 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "spacing": 6,
+  "margin-top": 6,
+  "margin-left": 8,
+  "margin-right": 8,
+  "modules-left": [
+    "custom/temple",
+    "sway/workspaces",
+    "custom/layout",
+    "custom/wifi",
+    "custom/backlight",
+    "pulseaudio"
+  ],
+  "modules-center": [
+    "custom/apps"
+  ],
+  "modules-right": [
+    "custom/telegram",
+    "battery",
+    "custom/clipboard",
+    "clock"
+  ],
+  "custom/layout": {
+    "exec": "__HOME__/.config/waybar/scripts/keyboard-layout.sh",
+    "return-type": "json",
+    "interval": 2,
+    "on-click": "swaymsg input type:keyboard xkb_switch_layout next",
+    "tooltip": true
+  },
+  "custom/temple": {
+    "exec": "printf ' TOS '",
+    "format": "{}",
+    "interval": 86400,
+    "tooltip": false
+  },
+  "custom/apps": {
+    "exec": "__HOME__/.config/waybar/scripts/window-strip.sh",
+    "return-type": "json",
+    "interval": 2,
+    "on-click": "rofi -show window",
+    "tooltip": true
+  },
+  "custom/wifi": {
+    "exec": "__HOME__/.config/waybar/scripts/wifi-status.sh",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "nm-connection-editor",
+    "on-click-right": "alacritty -e nmtui",
+    "tooltip": true
+  },
+  "custom/backlight": {
+    "exec": "__HOME__/.config/waybar/scripts/brightness-status.sh",
+    "return-type": "json",
+    "interval": 3,
+    "on-scroll-up": "brightnessctl set +5%",
+    "on-scroll-down": "brightnessctl set 5%-",
+    "tooltip": true
+  },
+  "custom/telegram": {
+    "exec": "__HOME__/.config/waybar/scripts/telegram-status.sh",
+    "return-type": "json",
+    "interval": 5,
+    "on-click": "__HOME__/.config/waybar/scripts/telegram-focus.sh",
+    "tooltip": true
+  },
+  "custom/clipboard": {
+    "exec": "__HOME__/.config/waybar/scripts/clipboard-status.sh",
+    "return-type": "json",
+    "interval": 3,
+    "on-click": "__HOME__/.config/sway/scripts/cliphist-menu.sh",
+    "on-click-right": "cliphist wipe",
+    "tooltip": true
+  },
+  "sway/workspaces": {
+    "all-outputs": true,
+    "disable-scroll": true,
+    "format": "{name}"
+  },
+  "clock": {
+    "format": " {:%a %d %H:%M} ",
+    "tooltip-format": "<big>{:%A, %d %B %Y}</big>\n<tt>{calendar}</tt>",
+    "calendar": {
+      "mode": "month",
+      "mode-mon-col": 3,
+      "weeks-pos": "right"
+    }
+  },
+  "pulseaudio": {
+    "format": " Vo {volume} ",
+    "format-muted": " Vo -- "
+  },
+  "battery": {
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "format": " Ba {capacity} ",
+    "format-charging": " Ac {capacity} ",
+    "format-plugged": " Ac {capacity} "
+  }
+}

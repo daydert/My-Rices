@@ -1,0 +1,35 @@
+@-moz-document url("about:newtab"), url("about:home"), url("about:blank") {
+  :root {
+    --newtab-background-color: #f6f9ff !important;
+    --newtab-text-primary-color: #0a1fa8 !important;
+    --newtab-primary-action-background: #fff35a !important;
+    --newtab-primary-action-background-pocket: #fff35a !important;
+  }
+
+  body {
+    background: #f6f9ff !important;
+    color: #0a1fa8 !important;
+  }
+
+  .top-site-outer .tile,
+  .top-site-button,
+  .card,
+  .search-wrapper input {
+    background: #ffffff !important;
+    color: #0a1fa8 !important;
+    border: 2px solid #0a1fa8 !important;
+    border-radius: 0 !important;
+    box-shadow: 2px 2px 0 #dce7ff !important;
+  }
+
+  .logo-and-wordmark,
+  .wordmark {
+    color: #0a1fa8 !important;
+  }
+
+  .search-wrapper .search-handoff-button,
+  .search-inner-wrapper,
+  .top-site-outer .tile {
+    border-radius: 0 !important;
+  }
+}

@@ -1,0 +1,130 @@
+* {
+  border: none;
+  border-radius: 0;
+  font-family: "FiraCode Nerd Font Mono";
+  font-size: 12px;
+  font-weight: 700;
+  min-height: 0;
+}
+
+window#waybar {
+  background: #59e1e6;
+  color: #0a1fa8;
+  border: 2px solid #0a1fa8;
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+tooltip {
+  background: #fffdf7;
+  color: #0a1fa8;
+  border: 2px solid #0a1fa8;
+}
+
+#custom-temple,
+#custom-apps,
+#custom-layout,
+#custom-wifi,
+#custom-backlight,
+#custom-telegram,
+#clock,
+#pulseaudio,
+#battery,
+#custom-clipboard,
+#workspaces button {
+  background: #ffffff;
+  color: #0a1fa8;
+  margin: 4px 0;
+  padding: 1px 7px;
+  border: 2px solid #0a1fa8;
+  box-shadow: 2px 2px 0 #d7ecf0;
+}
+
+#custom-temple {
+  background: #fff35a;
+  color: #0a1fa8;
+  letter-spacing: 1px;
+  box-shadow: 2px 2px 0 #c05d00;
+  margin-left: 6px;
+}
+
+#custom-apps {
+  background: #ffffff;
+  min-width: 0;
+  padding-left: 10px;
+  padding-right: 10px;
+  box-shadow: 2px 2px 0 #d7ecf0;
+}
+
+#clock {
+  font-size: 14px;
+  letter-spacing: 1px;
+  background: #ffffff;
+  box-shadow: 2px 2px 0 #d7ecf0;
+}
+
+#workspaces {
+  background: transparent;
+  margin: 0 2px;
+}
+
+#workspaces button {
+  min-width: 28px;
+  padding: 1px 7px;
+  background: #ffffff;
+  box-shadow: 2px 2px 0 #d7ecf0;
+}
+
+#workspaces button.active,
+#workspaces button.focused {
+  background: #fff35a;
+  color: #0a1fa8;
+  box-shadow: 2px 2px 0 #c05d00;
+}
+
+#workspaces button.urgent {
+  background: #ff8a65;
+  color: #1b004d;
+  box-shadow: 2px 2px 0 #7a1d00;
+}
+
+#custom-layout {
+  min-width: 88px;
+}
+
+#custom-wifi.connected,
+#custom-backlight,
+#pulseaudio {
+  background: #ffffff;
+  box-shadow: 2px 2px 0 #d7ecf0;
+}
+
+#custom-telegram.active {
+  background: #fff35a;
+  box-shadow: 2px 2px 0 #c05d00;
+}
+
+#custom-telegram.inactive {
+  background: #e8efff;
+  color: #6074a8;
+  box-shadow: 2px 2px 0 #d7ecf0;
+}
+
+#custom-wifi.warning,
+#battery.warning,
+#custom-clipboard.warning,
+#custom-backlight.warning {
+  background: #ffd54f;
+}
+
+#battery.critical {
+  background: #ff8a65;
+  color: #2b0011;
+  box-shadow: 2px 2px 0 #7a1d00;
+}
+
+#pulseaudio.muted,
+#custom-wifi.disconnected,
+#custom-apps.inactive {
+  background: #ffffff;
+  box-shadow: 2px 2px 0 #d7ecf0;
+}

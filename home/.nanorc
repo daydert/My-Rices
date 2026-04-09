@@ -1,0 +1,26 @@
+set linenumbers
+set mouse
+set autoindent
+set softwrap
+set atblanks
+set indicator
+set guidestripe 100
+set historylog
+set positionlog
+set jumpyscrolling
+set smooth
+set tabsize 4
+set constantshow
+set minibar
+set stateflags
+
+set titlecolor white,blue
+set statuscolor blue,yellow
+set keycolor lightblue
+set functioncolor blue
+set numbercolor lightblue
+set selectedcolor blue,cyan
+set spotcolor white,magenta
+set errorcolor white,red
+
+include "/usr/share/nano/*.nanorc"

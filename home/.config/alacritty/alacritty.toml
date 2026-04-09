@@ -1,0 +1,43 @@
+[window]
+decorations = "Full"
+opacity = 1.0
+padding = { x = 10, y = 10 }
+
+[font]
+normal = { family = "FiraCode Nerd Font Mono", style = "Regular" }
+size = 11.0
+
+[cursor]
+style = { shape = "Block", blinking = "Off" }
+
+[colors.primary]
+background = "#f6f9ff"
+foreground = "#0a1fa8"
+
+[colors.cursor]
+cursor = "#fff35a"
+text = "#0a1fa8"
+
+[colors.selection]
+background = "#59e1e6"
+text = "#0a1fa8"
+
+[colors.normal]
+black = "#0a1fa8"
+red = "#c05d00"
+green = "#007c59"
+yellow = "#c78b00"
+blue = "#3458c8"
+magenta = "#7a57b8"
+cyan = "#0b8fa1"
+white = "#d8e5ff"
+
+[colors.bright]
+black = "#6074a8"
+red = "#ff8a65"
+green = "#00a870"
+yellow = "#fff35a"
+blue = "#5f79c7"
+magenta = "#9f85ff"
+cyan = "#59e1e6"
+white = "#ffffff"

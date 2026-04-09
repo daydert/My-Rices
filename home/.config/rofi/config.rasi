@@ -1,0 +1,87 @@
+configuration {
+  show-icons: false;
+  display-drun: "RUN";
+  display-window: "TASKS";
+  drun-display-format: "{name}";
+  font: "FiraCode Nerd Font Mono 14";
+  modi: "drun,window";
+  hover-select: true;
+}
+
+* {
+  bg: #59e1e6ee;
+  bg-alt: #ffffff;
+  fg: #0a1fa8;
+  fg-soft: #6074a8;
+  accent: #fff35a;
+  urgent: #ff8a65;
+  borderc: #0a1fa8;
+}
+
+window {
+  location: north;
+  anchor: north;
+  width: 42%;
+  margin: 18px 0 0 0;
+  padding: 16px;
+  border: 2px;
+  border-color: @borderc;
+  background-color: @bg;
+}
+
+mainbox {
+  spacing: 12px;
+  children: [inputbar, listview];
+}
+
+inputbar {
+  padding: 10px 12px;
+  spacing: 10px;
+  border: 2px;
+  border-color: @borderc;
+  background-color: @accent;
+  text-color: @fg;
+  children: [prompt, entry];
+}
+
+prompt {
+  text-color: @fg;
+}
+
+entry {
+  text-color: @fg;
+  placeholder: "TempleOS";
+  placeholder-color: @fg-soft;
+}
+
+listview {
+  lines: 8;
+  columns: 1;
+  spacing: 10px;
+  cycle: true;
+  dynamic: false;
+  scrollbar: false;
+}
+
+element {
+  padding: 10px 12px;
+  border: 2px;
+  border-color: @borderc;
+  background-color: @bg-alt;
+  text-color: @fg;
+}
+
+element selected {
+  background-color: @accent;
+  text-color: @fg;
+}
+
+element urgent {
+  background-color: @urgent;
+  text-color: @fg;
+}
+
+element-text {
+  background-color: inherit;
+  text-color: inherit;
+}

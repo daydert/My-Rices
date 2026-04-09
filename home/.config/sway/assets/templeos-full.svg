@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#59e1e6"/>
+  <rect x="36" y="36" width="1528" height="928" fill="none" stroke="#ffffff" stroke-width="8"/>
+  <rect x="56" y="56" width="1488" height="888" fill="none" stroke="#0a1fa8" stroke-width="6"/>
+
+  <g opacity="0.95">
+    <polygon points="1110,70 1210,90 690,780 590,760" fill="#ffffff"/>
+    <polygon points="1128,70 1190,82 672,782 612,770" fill="#d4dde7"/>
+    <polygon points="560,710 640,790 420,930 340,850" fill="#fff35a"/>
+    <polygon points="594,740 628,774 408,914 374,880" fill="#c05d00"/>
+    <rect x="702" y="212" width="260" height="46" fill="#fff35a" transform="rotate(-46 832 235)"/>
+    <rect x="712" y="224" width="260" height="18" fill="#c05d00" transform="rotate(-46 842 233)"/>
+  </g>
+
+  <g>
+    <rect x="128" y="140" width="450" height="655" fill="#f7fbff" stroke="#0a1fa8" stroke-width="10"/>
+    <rect x="158" y="170" width="390" height="500" fill="#59e1e6" stroke="#0a1fa8" stroke-width="8"/>
+    <polygon points="348,252 388,252 388,530 468,530 468,570 388,570 388,748 348,748 348,570 258,570 258,530 348,530" fill="#fff35a"/>
+    <polygon points="388,252 420,252 420,570 500,570 500,608 420,608 420,790 388,790" fill="#c05d00" opacity="0.9"/>
+    <path d="M276 426 C322 400 362 402 406 424 C446 402 484 402 524 428" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="square"/>
+    <path d="M276 454 C320 432 362 436 406 454 C444 434 484 434 524 456" fill="none" stroke="#d5dde6" stroke-width="10" stroke-linecap="square"/>
+    <path d="M292 484 L328 660" fill="none" stroke="#ffffff" stroke-width="12"/>
+    <path d="M512 486 L484 660" fill="none" stroke="#ffffff" stroke-width="12"/>
+  </g>
+
+  <g>
+    <text x="640" y="330" font-family="FiraCode Nerd Font Mono, monospace" font-size="138" font-weight="700" fill="#fff35a" stroke="#0a1fa8" stroke-width="8">TempleOS</text>
+    <text x="646" y="332" font-family="FiraCode Nerd Font Mono, monospace" font-size="138" font-weight="700" fill="#fff35a">TempleOS</text>
+    <text x="644" y="410" font-family="FiraCode Nerd Font Mono, monospace" font-size="36" font-weight="700" fill="#ffffff" letter-spacing="6">PUBLIC DOMAIN OPERATING STYLE</text>
+  </g>
+
+  <g fill="#ffffff" opacity="0.95">
+    <polygon points="86,250 118,222 132,236 90,272"/>
+    <polygon points="146,220 172,196 188,210 152,238"/>
+    <polygon points="228,264 252,244 264,258 232,282"/>
+    <polygon points="296,206 316,188 328,202 302,222"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+font=FiraCode Nerd Font Mono 12
+background-color=#f6f9ff
+text-color=#0a1fa8
+border-color=#0a1fa8
+border-size=2
+default-timeout=5000
+padding=12
+margin=10
+width=360
+height=120
+outer-margin=14
+icons=0
+format=<b>%s</b>\n%b
